@@ -1,0 +1,1 @@
+# smart-application-ex-7
